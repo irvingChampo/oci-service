@@ -1,0 +1,8 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0.post1
+pandas==2.1.3
+scikit-learn==1.3.2 # Necesario si tu modelo fue entrenado con sklearn y guardado con joblib
+joblib==1.3.2       # Para cargar modelos entrenados con joblib
+pulp==2.7.0         # Para la optimización lineal
+psycopg2-binary==2.9.9 # Para la conexión a PostgreSQL
+python-dotenv==1.0.0

@@ -1,0 +1,4 @@
+.env
+stored_models/product_ids.pkl
+stored_models/consumption_model.pkl
+stored_models/preprocessor.pkl
